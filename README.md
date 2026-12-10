@@ -6,7 +6,9 @@
 > Esta versión **NO** incluye inicialización autónoma de la sonda.  
 > Requiere que la sonda ya esté configurada y transmitiendo (ej. desde SimpliVue en Windows).  
 > La inicialización autónoma será una fase posterior.
-> IMPORTANTE MODIFICAR LAS RUTAS DE DIRECTORIOS EN LOS SCRIPTS.
+>
+>
+**IMPORTANTE MODIFICAR LAS RUTAS DE DIRECTORIOS EN LOS SCRIPTS.**
 
 ---
 
