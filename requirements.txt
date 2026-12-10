@@ -1,0 +1,11 @@
+# Interson SP-L01 Linux Receiver v0.1 - Dependencias Python
+# Instalar en Devuan/Debian:
+#   apt-get update && apt-get install -y python3 python3-pip python3-tk libusb-1.0-0-dev
+#   pip3 install -r requirements.txt
+
+pyusb>=1.2.1
+numpy>=1.21.0
+pillow>=9.0.0
+
+# Para desarrollo/testing
+pytest>=7.0.0
